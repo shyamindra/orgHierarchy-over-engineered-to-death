@@ -1,0 +1,428 @@
+2025-08-04 23:02:34.289 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:02:34.291 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:02:34.291 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:02:34.291 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:02:34.292 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:02:34.292 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Manager
+2025-08-04 23:02:34.292 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Employee
+2025-08-04 23:02:34.293 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO, Manager, Employee
+2025-08-04 23:02:34.307 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 0 employees
+2025-08-04 23:02:34.307 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+2025-08-04 23:02:34.310 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:02:34.310 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:02:34.310 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:02:34.310 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:02:34.311 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:02:34.311 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:02:34.311 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:02:34.311 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Steve
+2025-08-04 23:02:34.311 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Alex
+2025-08-04 23:02:34.311 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Alan
+2025-08-04 23:02:34.311 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:02:34.311 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Martin
+2025-08-04 23:02:34.311 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: David
+2025-08-04 23:02:34.311 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Steve, Alex, Alan, Jamie, Martin, David
+2025-08-04 23:02:34.316 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:02:34.317 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:02:34.317 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:02:34.317 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:02:34.317 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Manager
+2025-08-04 23:02:34.317 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO, Manager
+2025-08-04 23:02:34.321 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:02:34.321 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:02:34.321 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:02:34.321 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:02:34.321 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Manager
+2025-08-04 23:02:34.321 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO, Manager
+2025-08-04 23:02:34.433 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:02:34.433 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:02:34.433 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:02:34.433 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:02:34.433 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:02:34.433 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Manager
+2025-08-04 23:02:34.433 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Employee
+2025-08-04 23:02:34.433 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO, Manager, Employee
+2025-08-04 23:02:34.440 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:02:34.440 [main] INFO  c.o.h.service.HierarchyService - Hierarchy data cleared
+2025-08-04 23:02:34.443 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:02:34.445 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:02:34.445 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:02:34.445 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:02:34.445 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:02:34.445 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:02:34.445 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Manager
+2025-08-04 23:02:34.445 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Employee
+2025-08-04 23:02:34.445 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO, Manager, Employee
+2025-08-04 23:02:34.448 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO1 (ID: 1)
+2025-08-04 23:02:34.448 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO2 (ID: 2)
+2025-08-04 23:02:34.448 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 3)
+2025-08-04 23:02:34.448 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:02:34.448 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO1
+2025-08-04 23:02:34.448 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO2
+2025-08-04 23:02:34.448 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Manager
+2025-08-04 23:02:34.448 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO1, CEO2, Manager
+2025-08-04 23:02:34.452 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp1 (ID: 1)
+2025-08-04 23:02:34.453 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp2 (ID: 2)
+2025-08-04 23:02:34.453 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:02:34.453 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Emp1
+2025-08-04 23:02:34.453 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Emp2
+2025-08-04 23:02:34.453 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Emp1, Emp2
+2025-08-04 23:02:34.455 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:02:34.457 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:02:34.457 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 1 employees
+2025-08-04 23:02:34.458 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Employee
+2025-08-04 23:02:34.458 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Employee
+2025-08-04 23:03:34.397 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:03:34.399 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:03:34.399 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:03:34.399 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:03:34.400 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:03:34.401 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:03:34.401 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:03:34.401 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:03:34.409 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 0 employees
+2025-08-04 23:03:34.409 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+2025-08-04 23:03:34.411 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:03:34.411 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:03:34.411 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:03:34.411 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:03:34.411 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:03:34.411 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:03:34.412 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:03:34.412 [main] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+2025-08-04 23:03:34.412 [main] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+2025-08-04 23:03:34.412 [main] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+2025-08-04 23:03:34.412 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:03:34.412 [main] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+2025-08-04 23:03:34.412 [main] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+2025-08-04 23:03:34.412 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+2025-08-04 23:03:34.417 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:03:34.417 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:03:34.417 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:03:34.417 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:03:34.417 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:03:34.417 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:03:34.420 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:03:34.421 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:03:34.421 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:03:34.421 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:03:34.421 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:03:34.421 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:03:34.526 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:03:34.527 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:03:34.527 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:03:34.527 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:03:34.527 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:03:34.527 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:03:34.527 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:03:34.527 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:03:34.532 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:03:34.532 [main] INFO  c.o.h.service.HierarchyService - Hierarchy data cleared
+2025-08-04 23:03:34.533 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:03:34.535 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:03:34.535 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:03:34.535 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:03:34.535 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:03:34.535 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:03:34.535 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:03:34.535 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:03:34.535 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:03:34.537 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO1 (ID: 1)
+2025-08-04 23:03:34.538 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO2 (ID: 2)
+2025-08-04 23:03:34.538 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 3)
+2025-08-04 23:03:34.538 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:03:34.538 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO1
+2025-08-04 23:03:34.538 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO2
+2025-08-04 23:03:34.538 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO1
+2025-08-04 23:03:34.538 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO1, CEO2
+2025-08-04 23:03:34.544 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp1 (ID: 1)
+2025-08-04 23:03:34.544 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp2 (ID: 2)
+2025-08-04 23:03:34.544 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:03:34.544 [main] DEBUG c.o.h.service.HierarchyService - Emp1 reports to Emp2
+2025-08-04 23:03:34.544 [main] DEBUG c.o.h.service.HierarchyService - Emp2 reports to Emp1
+2025-08-04 23:03:34.544 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+2025-08-04 23:03:34.547 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:03:34.551 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:03:34.551 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 1 employees
+2025-08-04 23:03:34.551 [main] WARN  c.o.h.service.HierarchyService - Employee Employee has invalid manager ID: 999
+2025-08-04 23:03:34.552 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Employee
+2025-08-04 23:04:12.522 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:04:12.524 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:04:12.524 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:04:12.524 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:04:12.525 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:04:12.525 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:04:12.526 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:04:12.526 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:04:12.534 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 0 employees
+2025-08-04 23:04:12.535 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+2025-08-04 23:04:12.536 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:04:12.537 [main] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+2025-08-04 23:04:12.537 [main] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+2025-08-04 23:04:12.537 [main] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+2025-08-04 23:04:12.537 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:04:12.537 [main] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+2025-08-04 23:04:12.537 [main] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+2025-08-04 23:04:12.537 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+2025-08-04 23:04:12.541 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:04:12.541 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:04:12.541 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:04:12.541 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:04:12.541 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:04:12.541 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:04:12.543 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:04:12.543 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:04:12.544 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:04:12.544 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:04:12.544 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:04:12.544 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:04:12.645 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:04:12.645 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:04:12.645 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:04:12.645 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:04:12.646 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:04:12.646 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:04:12.646 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:04:12.646 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:04:12.651 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:04:12.651 [main] INFO  c.o.h.service.HierarchyService - Hierarchy data cleared
+2025-08-04 23:04:12.653 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:04:12.655 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:04:12.656 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:04:12.656 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:04:12.656 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:04:12.656 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:04:12.656 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:04:12.656 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:04:12.656 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:04:12.659 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO1 (ID: 1)
+2025-08-04 23:04:12.660 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO2 (ID: 2)
+2025-08-04 23:04:12.660 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 3)
+2025-08-04 23:04:12.660 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:04:12.660 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO1
+2025-08-04 23:04:12.660 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO2
+2025-08-04 23:04:12.660 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO1
+2025-08-04 23:04:12.660 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO1, CEO2
+2025-08-04 23:04:12.666 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp1 (ID: 1)
+2025-08-04 23:04:12.667 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp2 (ID: 2)
+2025-08-04 23:04:12.667 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:04:12.667 [main] DEBUG c.o.h.service.HierarchyService - Emp1 reports to Emp2
+2025-08-04 23:04:12.667 [main] DEBUG c.o.h.service.HierarchyService - Emp2 reports to Emp1
+2025-08-04 23:04:12.669 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:04:12.671 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:04:12.671 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 1 employees
+2025-08-04 23:04:12.671 [main] WARN  c.o.h.service.HierarchyService - Employee Employee has invalid manager ID: 999
+2025-08-04 23:04:12.671 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Employee
+2025-08-04 23:04:47.884 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:04:47.886 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:04:47.886 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:04:47.886 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:04:47.886 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:04:47.887 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:04:47.987 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":1,"name":"CEO","manager_id":null}]
+2025-08-04 23:05:28.033 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:28.034 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:28.035 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:05:28.035 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:28.035 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:28.035 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:28.156 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":1,"name":"CEO","manager_id":null}]
+2025-08-04 23:05:48.798 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:48.799 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:48.800 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:05:48.800 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:48.800 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:48.800 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:48.899 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":1,"name":"CEO","manager_id":null,"subordinates":[{"id":2,"name":"Manager","manager_id":1,"subordinates":[]}]}]
+2025-08-04 23:05:55.364 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:55.366 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:55.366 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:05:55.366 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:05:55.367 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:55.367 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:55.367 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:05:55.368 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:55.376 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 0 employees
+2025-08-04 23:05:55.376 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+2025-08-04 23:05:55.378 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:05:55.378 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:05:55.378 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:05:55.378 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:05:55.378 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:05:55.379 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:05:55.379 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:05:55.379 [main] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+2025-08-04 23:05:55.379 [main] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+2025-08-04 23:05:55.379 [main] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+2025-08-04 23:05:55.379 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:05:55.379 [main] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+2025-08-04 23:05:55.379 [main] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+2025-08-04 23:05:55.379 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+2025-08-04 23:05:55.382 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:55.383 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:55.383 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:05:55.383 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:55.383 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:55.383 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:55.384 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:55.385 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:55.385 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:05:55.385 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:55.385 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:55.385 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:55.493 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":1,"name":"CEO","manager_id":null,"subordinates":[{"id":2,"name":"Manager","manager_id":1,"subordinates":[]}]}]
+2025-08-04 23:05:55.496 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:55.496 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:55.496 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:05:55.496 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:05:55.496 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:55.496 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:55.496 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:05:55.496 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:55.501 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:05:55.501 [main] INFO  c.o.h.service.HierarchyService - Hierarchy data cleared
+2025-08-04 23:05:55.503 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:05:55.505 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:05:55.505 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:05:55.505 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:05:55.505 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:05:55.505 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:05:55.505 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:05:55.505 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:05:55.505 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:05:55.506 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO1 (ID: 1)
+2025-08-04 23:05:55.506 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO2 (ID: 2)
+2025-08-04 23:05:55.506 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 3)
+2025-08-04 23:05:55.506 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:05:55.507 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO1
+2025-08-04 23:05:55.507 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO2
+2025-08-04 23:05:55.507 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO1
+2025-08-04 23:05:55.507 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO1, CEO2
+2025-08-04 23:05:55.511 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp1 (ID: 1)
+2025-08-04 23:05:55.511 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp2 (ID: 2)
+2025-08-04 23:05:55.511 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:05:55.511 [main] DEBUG c.o.h.service.HierarchyService - Emp1 reports to Emp2
+2025-08-04 23:05:55.511 [main] DEBUG c.o.h.service.HierarchyService - Emp2 reports to Emp1
+2025-08-04 23:05:55.513 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:05:55.516 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:05:55.516 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 1 employees
+2025-08-04 23:05:55.516 [main] WARN  c.o.h.service.HierarchyService - Employee Employee has invalid manager ID: 999
+2025-08-04 23:05:55.516 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Employee
+2025-08-04 23:06:11.179 [com.org.hierarchy.Main.main()] INFO  com.org.hierarchy.Main - Starting Organizational Hierarchy Application
+2025-08-04 23:06:11.180 [com.org.hierarchy.Main.main()] INFO  com.org.hierarchy.Main - Adding sample employees from the coding challenge
+2025-08-04 23:06:11.181 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:06:11.181 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] INFO  com.org.hierarchy.Main - Added 6 employees
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+2025-08-04 23:06:11.182 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+2025-08-04 23:06:11.183 [com.org.hierarchy.Main.main()] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+2025-08-04 23:06:11.263 [com.org.hierarchy.Main.main()] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":150,"name":"Jamie","manager_id":null,"subordinates":[{"id":400,"name":"Steve","manager_id":150,"subordinates":[{"id":190,"name":"David","manager_id":400,"subordinates":[]}]},{"id":100,"name":"Alan","manager_id":150,"subordinates":[{"id":275,"name":"Alex","manager_id":100,"subordinates":[]},{"id":220,"name":"Martin","manager_id":100,"subordinates":[]}]}]}]
+2025-08-04 23:06:11.264 [com.org.hierarchy.Main.main()] INFO  com.org.hierarchy.Main - Application completed successfully
+2025-08-04 23:13:03.920 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:13:03.921 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:13:03.921 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:13:03.921 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:13:03.922 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:13:03.922 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:13:03.922 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:13:03.922 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:13:03.931 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 0 employees
+2025-08-04 23:13:03.931 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+2025-08-04 23:13:03.933 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+2025-08-04 23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+2025-08-04 23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+2025-08-04 23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+2025-08-04 23:13:03.935 [main] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+2025-08-04 23:13:03.935 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+2025-08-04 23:13:03.938 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:13:03.939 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:13:03.939 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:13:03.939 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:13:03.939 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:13:03.939 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:13:03.941 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:13:03.941 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:13:03.941 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:13:03.941 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:13:03.941 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:13:03.942 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:13:04.042 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":1,"name":"CEO","manager_id":null,"subordinates":[{"id":2,"name":"Manager","manager_id":1,"subordinates":[]}]}]
+2025-08-04 23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:13:04.045 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:13:04.045 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:13:04.045 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:13:04.050 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:13:04.050 [main] INFO  c.o.h.service.HierarchyService - Hierarchy data cleared
+2025-08-04 23:13:04.052 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:13:04.053 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+2025-08-04 23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+2025-08-04 23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+2025-08-04 23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:13:04.054 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+2025-08-04 23:13:04.054 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+2025-08-04 23:13:04.054 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+2025-08-04 23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+2025-08-04 23:13:04.055 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO1 (ID: 1)
+2025-08-04 23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO2 (ID: 2)
+2025-08-04 23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 3)
+2025-08-04 23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+2025-08-04 23:13:04.056 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO1
+2025-08-04 23:13:04.056 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO2
+2025-08-04 23:13:04.056 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO1
+2025-08-04 23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO1, CEO2
+2025-08-04 23:13:04.061 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp1 (ID: 1)
+2025-08-04 23:13:04.061 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp2 (ID: 2)
+2025-08-04 23:13:04.061 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+2025-08-04 23:13:04.061 [main] DEBUG c.o.h.service.HierarchyService - Emp1 reports to Emp2
+2025-08-04 23:13:04.061 [main] DEBUG c.o.h.service.HierarchyService - Emp2 reports to Emp1
+2025-08-04 23:13:04.063 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+2025-08-04 23:13:04.065 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+2025-08-04 23:13:04.066 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 1 employees
+2025-08-04 23:13:04.066 [main] WARN  c.o.h.service.HierarchyService - Employee Employee has invalid manager ID: 999
+2025-08-04 23:13:04.066 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Employee
+2025-08-04 23:13:19.077 [main] INFO  com.org.hierarchy.Main - Starting Organizational Hierarchy Application
+2025-08-04 23:13:19.079 [main] INFO  com.org.hierarchy.Main - Adding sample employees from the coding challenge
+2025-08-04 23:13:19.079 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+2025-08-04 23:13:19.080 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+2025-08-04 23:13:19.080 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+2025-08-04 23:13:19.080 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+2025-08-04 23:13:19.080 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+2025-08-04 23:13:19.080 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+2025-08-04 23:13:19.080 [main] INFO  com.org.hierarchy.Main - Added 6 employees
+2025-08-04 23:13:19.080 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+2025-08-04 23:13:19.081 [main] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+2025-08-04 23:13:19.082 [main] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+2025-08-04 23:13:19.082 [main] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+2025-08-04 23:13:19.082 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+2025-08-04 23:13:19.082 [main] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+2025-08-04 23:13:19.082 [main] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+2025-08-04 23:13:19.083 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+2025-08-04 23:13:19.248 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":150,"name":"Jamie","manager_id":null,"subordinates":[{"id":400,"name":"Steve","manager_id":150,"subordinates":[{"id":190,"name":"David","manager_id":400,"subordinates":[]}]},{"id":100,"name":"Alan","manager_id":150,"subordinates":[{"id":275,"name":"Alex","manager_id":100,"subordinates":[]},{"id":220,"name":"Martin","manager_id":100,"subordinates":[]}]}]}]
+2025-08-04 23:13:19.253 [main] INFO  com.org.hierarchy.Main - Application completed successfully

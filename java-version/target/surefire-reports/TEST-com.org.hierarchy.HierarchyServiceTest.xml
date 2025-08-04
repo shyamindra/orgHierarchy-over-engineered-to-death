@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.org.hierarchy.HierarchyServiceTest" time="0.285" tests="15" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/sid/projects/random/org-hierarchy/java-version/target/test-classes:/home/sid/projects/random/org-hierarchy/java-version/target/classes:/home/sid/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/sid/.m2/repository/ch/qos/logback/logback-classic/1.2.11/logback-classic-1.2.11.jar:/home/sid/.m2/repository/ch/qos/logback/logback-core/1.2.11/logback-core-1.2.11.jar:/home/sid/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.4/jackson-databind-2.13.4.jar:/home/sid/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar:/home/sid/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter/5.8.2/junit-jupiter-5.8.2.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar:/home/sid/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/sid/.m2/repository/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar:/home/sid/.m2/repository/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.8.2/junit-jupiter-params-5.8.2.jar:/home/sid/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:"/>
+    <property name="java.vm.vendor" value="Arch Linux"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://openjdk.org/"/>
+    <property name="user.timezone" value="Australia/Melbourne"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="AU"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-24-openjdk/lib"/>
+    <property name="sun.java.command" value="/home/sid/projects/random/org-hierarchy/java-version/target/surefire/surefirebooter-20250804231303448_3.jar /home/sid/projects/random/org-hierarchy/java-version/target/surefire 2025-08-04T23-13-03_386-jvmRun1 surefire-20250804231303448_1tmp surefire_0-20250804231303448_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/sid/projects/random/org-hierarchy/java-version/target/test-classes:/home/sid/projects/random/org-hierarchy/java-version/target/classes:/home/sid/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/sid/.m2/repository/ch/qos/logback/logback-classic/1.2.11/logback-classic-1.2.11.jar:/home/sid/.m2/repository/ch/qos/logback/logback-core/1.2.11/logback-core-1.2.11.jar:/home/sid/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.4/jackson-databind-2.13.4.jar:/home/sid/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar:/home/sid/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter/5.8.2/junit-jupiter-5.8.2.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.8.2/junit-jupiter-api-5.8.2.jar:/home/sid/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/sid/.m2/repository/org/junit/platform/junit-platform-commons/1.8.2/junit-platform-commons-1.8.2.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.8.2/junit-jupiter-engine-5.8.2.jar:/home/sid/.m2/repository/org/junit/platform/junit-platform-engine/1.8.2/junit-platform-engine-1.8.2.jar:/home/sid/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.8.2/junit-jupiter-params-5.8.2.jar:/home/sid/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/sid"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="/usr/lib/jvm/java-24-openjdk"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/sid/projects/random/org-hierarchy/java-version"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/home/sid/projects/random/org-hierarchy/java-version/target/surefire/surefirebooter-20250804231303448_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2"/>
+    <property name="user.name" value="sid"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.12.39-1-MANJARO"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/sid/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="/home/sid/projects/random/org-hierarchy/java-version"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/opt/cursor/squashfs-root/usr/lib/:/opt/cursor/squashfs-root/usr/lib32/:/opt/cursor/squashfs-root/usr/lib64/:/opt/cursor/squashfs-root/lib/:/opt/cursor/squashfs-root/lib/i386-linux-gnu/:/opt/cursor/squashfs-root/lib/x86_64-linux-gnu/:/opt/cursor/squashfs-root/lib/aarch64-linux-gnu/:/opt/cursor/squashfs-root/lib32/:/opt/cursor/squashfs-root/lib64/::/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Arch Linux"/>
+    <property name="java.vm.version" value="24.0.2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="testGetPathToRoot" classname="com.org.hierarchy.HierarchyServiceTest" time="0.133">
+    <system-out><![CDATA[23:13:03.920 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+23:13:03.921 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+23:13:03.921 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+23:13:03.921 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+23:13:03.922 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+23:13:03.922 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+23:13:03.922 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+23:13:03.922 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+]]></system-out>
+  </testcase>
+  <testcase name="testEmptyHierarchy" classname="com.org.hierarchy.HierarchyServiceTest" time="0.002">
+    <system-out><![CDATA[23:13:03.931 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 0 employees
+23:13:03.931 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: 
+]]></system-out>
+  </testcase>
+  <testcase name="testBuildChallengeHierarchy" classname="com.org.hierarchy.HierarchyServiceTest" time="0.003">
+    <system-out><![CDATA[23:13:03.933 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alan (ID: 100)
+23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Martin (ID: 220)
+23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Jamie (ID: 150)
+23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Alex (ID: 275)
+23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: Steve (ID: 400)
+23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Added employee: David (ID: 190)
+23:13:03.934 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 6 employees
+23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Steve reports to Jamie
+23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Alex reports to Alan
+23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Alan reports to Jamie
+23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: Jamie
+23:13:03.934 [main] DEBUG c.o.h.service.HierarchyService - Martin reports to Alan
+23:13:03.935 [main] DEBUG c.o.h.service.HierarchyService - David reports to Steve
+23:13:03.935 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Jamie
+]]></system-out>
+  </testcase>
+  <testcase name="testGetHierarchyHtml" classname="com.org.hierarchy.HierarchyServiceTest" time="0.003">
+    <system-out><![CDATA[23:13:03.938 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+23:13:03.939 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+23:13:03.939 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+23:13:03.939 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+23:13:03.939 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+23:13:03.939 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+]]></system-out>
+  </testcase>
+  <testcase name="testGetHierarchyJson" classname="com.org.hierarchy.HierarchyServiceTest" time="0.102">
+    <system-out><![CDATA[23:13:03.941 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+23:13:03.941 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+23:13:03.941 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+23:13:03.941 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+23:13:03.941 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+23:13:03.942 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+23:13:04.042 [main] DEBUG c.o.h.service.HierarchyService - Generated JSON: [{"id":1,"name":"CEO","manager_id":null,"subordinates":[{"id":2,"name":"Manager","manager_id":1,"subordinates":[]}]}]
+]]></system-out>
+  </testcase>
+  <testcase name="testGetHierarchyText" classname="com.org.hierarchy.HierarchyServiceTest" time="0.002">
+    <system-out><![CDATA[23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+23:13:04.045 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+23:13:04.045 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+23:13:04.045 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+23:13:04.045 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+]]></system-out>
+  </testcase>
+  <testcase name="testAddNullEmployee" classname="com.org.hierarchy.HierarchyServiceTest" time="0.002"/>
+  <testcase name="testClear" classname="com.org.hierarchy.HierarchyServiceTest" time="0.001">
+    <system-out><![CDATA[23:13:04.050 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+23:13:04.050 [main] INFO  c.o.h.service.HierarchyService - Hierarchy data cleared
+]]></system-out>
+  </testcase>
+  <testcase name="testAddEmployee" classname="com.org.hierarchy.HierarchyServiceTest" time="0.001">
+    <system-out><![CDATA[23:13:04.052 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+]]></system-out>
+  </testcase>
+  <testcase name="testBuildSimpleHierarchy" classname="com.org.hierarchy.HierarchyServiceTest" time="0.001">
+    <system-out><![CDATA[23:13:04.053 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO (ID: 1)
+23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 2)
+23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 3)
+23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+23:13:04.054 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO
+23:13:04.054 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO
+23:13:04.054 [main] DEBUG c.o.h.service.HierarchyService - Employee reports to Manager
+23:13:04.054 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO
+]]></system-out>
+  </testcase>
+  <testcase name="testMultipleRootEmployees" classname="com.org.hierarchy.HierarchyServiceTest" time="0.002">
+    <system-out><![CDATA[23:13:04.055 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO1 (ID: 1)
+23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Added employee: CEO2 (ID: 2)
+23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Added employee: Manager (ID: 3)
+23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 3 employees
+23:13:04.056 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO1
+23:13:04.056 [main] DEBUG c.o.h.service.HierarchyService - Found root employee: CEO2
+23:13:04.056 [main] DEBUG c.o.h.service.HierarchyService - Manager reports to CEO1
+23:13:04.056 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: CEO1, CEO2
+]]></system-out>
+  </testcase>
+  <testcase name="testGetNonExistentEmployee" classname="com.org.hierarchy.HierarchyServiceTest" time="0.002"/>
+  <testcase name="testCircularReference" classname="com.org.hierarchy.HierarchyServiceTest" time="0.002">
+    <system-out><![CDATA[23:13:04.061 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp1 (ID: 1)
+23:13:04.061 [main] INFO  c.o.h.service.HierarchyService - Added employee: Emp2 (ID: 2)
+23:13:04.061 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 2 employees
+23:13:04.061 [main] DEBUG c.o.h.service.HierarchyService - Emp1 reports to Emp2
+23:13:04.061 [main] DEBUG c.o.h.service.HierarchyService - Emp2 reports to Emp1
+]]></system-out>
+  </testcase>
+  <testcase name="testAddDuplicateEmployee" classname="com.org.hierarchy.HierarchyServiceTest" time="0.001">
+    <system-out><![CDATA[23:13:04.063 [main] INFO  c.o.h.service.HierarchyService - Added employee: John (ID: 1)
+]]></system-out>
+  </testcase>
+  <testcase name="testEmployeeWithInvalidManager" classname="com.org.hierarchy.HierarchyServiceTest" time="0.001">
+    <system-out><![CDATA[23:13:04.065 [main] INFO  c.o.h.service.HierarchyService - Added employee: Employee (ID: 1)
+23:13:04.066 [main] INFO  c.o.h.service.HierarchyService - Building hierarchy for 1 employees
+23:13:04.066 [main] WARN  c.o.h.service.HierarchyService - Employee Employee has invalid manager ID: 999
+23:13:04.066 [main] INFO  c.o.h.service.HierarchyService - Hierarchy built successfully. Root employees: Employee
+]]></system-out>
+  </testcase>
+</testsuite>
